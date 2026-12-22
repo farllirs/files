@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-labelledby="titulo">
+  <title id="titulo">Tarjeta de estadísticas de files (versión v0.2.0): 1.790 archivos, 3.149 líneas de código, 3 lenguajes y 0 casos de prueba detectados.</title>
+  <rect width="860" height="300" rx="20" fill="#171926" stroke="#2B2E40" stroke-width="1"/>
+  <circle cx="38" cy="40" r="5" fill="#B9B7F7"/>
+  <circle cx="54" cy="40" r="5" fill="#EE6A82"/>
+  <circle cx="70" cy="40" r="5" fill="#F5A524"/>
+  <text x="88" y="47" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#F2EFE8">files</text>
+  <text x="832" y="44" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#9497AB">v0.2.0 · MIT</text>
+  <text x="28" y="74" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#9497AB">Explorador de archivos local para Termux y Node.js: ir a cualquier ruta, editor, vista previa, copiar/m…</text>
+  <g>
+    <rect x="28" y="92" width="192" height="112" rx="14" fill="#0D0E14" stroke="#2B2E40" stroke-width="1"/>
+    <rect x="44" y="110" width="26" height="4" rx="2" fill="#B9B7F7"/>
+    <text x="44" y="160" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#F2EFE8">1.790</text>
+    <text x="44" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">Archivos</text>
+  </g>
+  <g>
+    <rect x="232" y="92" width="192" height="112" rx="14" fill="#0D0E14" stroke="#2B2E40" stroke-width="1"/>
+    <rect x="248" y="110" width="26" height="4" rx="2" fill="#EE6A82"/>
+    <text x="248" y="160" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#F2EFE8">3.149</text>
+    <text x="248" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">Líneas de código</text>
+  </g>
+  <g>
+    <rect x="436" y="92" width="192" height="112" rx="14" fill="#0D0E14" stroke="#2B2E40" stroke-width="1"/>
+    <rect x="452" y="110" width="26" height="4" rx="2" fill="#F5A524"/>
+    <text x="452" y="160" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#F2EFE8">3</text>
+    <text x="452" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">Lenguajes</text>
+  </g>
+  <g>
+    <rect x="640" y="92" width="192" height="112" rx="14" fill="#0D0E14" stroke="#2B2E40" stroke-width="1"/>
+    <rect x="656" y="110" width="26" height="4" rx="2" fill="#B9B7F7"/>
+    <text x="656" y="160" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#F2EFE8">0</text>
+    <text x="656" y="184" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">Casos de prueba</text>
+  </g>
+  <line x1="28" y1="228" x2="832" y2="228" stroke="#2B2E40" stroke-width="1"/>
+  <text x="430" y="254" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#9497AB">SORENA · estadísticas contadas del repositorio</text>
+</svg>

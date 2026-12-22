@@ -1,0 +1,42 @@
+{
+  "name": "files",
+  "version": "0.2.0",
+  "description": "Explorador de archivos local para Termux y Node.js: ir a cualquier ruta, editor, vista previa, copiar/mover, comprimir, subir y buscar",
+  "scripts": {
+    "start": "node ./bin/files.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "termux",
+    "android",
+    "file-manager",
+    "file-explorer",
+    "local-server",
+    "editor"
+  ],
+  "author": "farllirs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farllirs/files.git"
+  },
+  "homepage": "https://github.com/farllirs/files#readme",
+  "bugs": {
+    "url": "https://github.com/farllirs/files/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "files": "./bin/files.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "public",
+    "README.md",
+    "LICENSE",
+    "CREDITS.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

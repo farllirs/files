@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'FredokaLocal'; src: url('./Fredoka-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+*{box-sizing:border-box} html,body{margin:0;width:1280px;height:420px;overflow:hidden}
+body{background:#121720;font-family:'FredokaLocal',ui-sans-serif,system-ui,sans-serif;}
+.canvas{position:relative;width:1280px;height:420px;background:#121720;overflow:hidden;border-radius:0}
+.bg-grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:36px 36px}
+.frame{position:absolute;inset:24px;border:3px solid #eef1f5;border-radius:34px;background:#171d28;box-shadow:10px 10px 0 #00000055;overflow:hidden}
+.glow-a{position:absolute;left:540px;top:-40px;width:260px;height:260px;border-radius:50%;background:#f6c44520;}
+.glow-b{position:absolute;left:700px;top:-20px;width:280px;height:280px;border-radius:50%;background:#4a7bd820;}
+.glow-c{position:absolute;right:120px;top:-30px;width:260px;height:260px;border-radius:50%;background:#e04a7a20;}
+.left{position:absolute;left:64px;top:64px}
+.tag{display:inline-block;padding:9px 16px;border:2px solid #3a4556;border-radius:999px;background:#10151d;color:#9aa8ba;font-size:16px;letter-spacing:2px}
+.wordmark{margin-top:28px;font-size:118px;line-height:.9;color:#f3f5f8;letter-spacing:-2px}
+.wordmark span{color:#86a9e6}
+.sub{margin-top:20px;font-size:28px;color:#9aa8ba;letter-spacing:2px}
+.icons{position:absolute;right:80px;top:52px;width:520px;height:300px}
+.ring{position:absolute;border-radius:30px;border:3px solid #2a3342;background:#1b2230}
+.r1{left:10px;top:64px;width:170px;height:170px;transform:rotate(-8deg)}
+.r2{left:160px;top:26px;width:220px;height:220px;transform:rotate(0deg);background:#1e2635;z-index:2;border-color:#44506a}
+.r3{right:10px;top:64px;width:170px;height:170px;transform:rotate(8deg)}
+.icon{position:absolute;display:flex;align-items:center;justify-content:center}
+.icon img{width:100%;height:100%;object-fit:contain;display:block;filter: drop-shadow(0 8px 0 rgba(0,0,0,0.25));}
+.star{width:145px;height:145px;left:22px;top:76px;transform:rotate(-14deg)}
+.cat{width:210px;height:210px;left:165px;top:30px;z-index:3}
+.skull{width:145px;height:145px;right:22px;top:76px;transform:rotate(14deg)}
+.names{position:absolute;right:110px;bottom:40px;display:flex;gap:16px}
+.chip{padding:8px 14px;border-radius:999px;font-size:16px;border:2px solid #2e394a;background:#10151d;color:#9aa8ba}
+.chip.y{color:#FDC335}.chip.b{color:#7fa7ef}.chip.r{color:#ff6a97}
+</style></head><body>
+<div class="canvas"><div class="frame">
+  <div class="bg-grid"></div><div class="glow-a"></div><div class="glow-b"></div><div class="glow-c"></div>
+  <div class="left">
+    <div class="tag">TERMUX · NODE.JS · LOCAL</div>
+    <div class="wordmark">files<span>.</span></div>
+    <div class="sub">explorador de archivos</div>
+  </div>
+  <div class="icons">
+    <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+    <div class="icon star"><img src="nagi-sub.svg" alt=""></div>
+    <div class="icon cat"><img src="soi-sub.svg" alt=""></div>
+    <div class="icon skull"><img src="rena-sub.svg" alt=""></div>
+  </div>
+  <div class="names"><span class="chip y">★ nagí</span><span class="chip b">● soi</span><span class="chip r">◆ rena</span></div>
+</div></div>
+</body></html>

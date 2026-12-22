@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-labelledby="titulo">
+  <title id="titulo">Distribución de lenguajes por bytes: JavaScript 70.7 %, CSS 22.4 %, HTML 6.9 %.</title>
+  <defs><clipPath id="barra"><rect x="28" y="62" width="804" height="20" rx="10"/></clipPath></defs>
+  <rect width="860" height="220" rx="20" fill="#171926" stroke="#2B2E40" stroke-width="1"/>
+  <text x="28" y="44" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#F2EFE8">Lenguajes</text>
+  <text x="832" y="44" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#9497AB">porcentaje por bytes</text>
+  <rect x="28" y="62" width="804" height="20" rx="10" fill="#0D0E14" stroke="#2B2E40" stroke-width="1"/>
+  <g clip-path="url(#barra)"><rect x="28.00" y="62" width="568.53" height="20" fill="#A7A5F4"/><rect x="596.53" y="62" width="179.93" height="20" fill="#E8506A"/><rect x="776.46" y="62" width="55.54" height="20" fill="#F5A524"/></g>
+  <circle cx="33" cy="112" r="5" fill="#A7A5F4"/>
+  <text x="46" y="116" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F2EFE8">JavaScript</text>
+  <text x="418" y="116" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">70.7 % · 3 arch.</text>
+  <circle cx="33" cy="140" r="5" fill="#E8506A"/>
+  <text x="46" y="144" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F2EFE8">CSS</text>
+  <text x="418" y="144" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">22.4 % · 1 arch.</text>
+  <circle cx="33" cy="168" r="5" fill="#F5A524"/>
+  <text x="46" y="172" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F2EFE8">HTML</text>
+  <text x="418" y="172" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#9497AB">6.9 % · 1 arch.</text>
+  <line x1="28" y1="194" x2="832" y2="194" stroke="#2B2E40" stroke-width="1"/>
+  <text x="430" y="204" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#9497AB">SORENA · lenguajes por extensión de archivo</text>
+</svg>

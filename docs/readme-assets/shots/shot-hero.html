@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:1280px;height:520px;overflow:hidden}
+body{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#eef1f5;color:#14171c}
+.canvas{position:relative;width:1280px;height:520px;background:#eef1f5;overflow:hidden}
+.frame{position:absolute;inset:28px;border:3px solid #14171c;border-radius:18px;background:#f7f8fa;box-shadow:8px 8px 0 #14171c;overflow:hidden}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#14171c0d 1px,transparent 1px),linear-gradient(90deg,#14171c0d 1px,transparent 1px);background-size:32px 32px}
+.accent{position:absolute;right:-40px;top:-40px;width:360px;height:360px;border-radius:50%;background:#dce5f3;border:3px solid #14171c}
+.accent2{position:absolute;left:520px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:#f7e7a8;border:3px solid #14171c;opacity:.7}
+.left{position:absolute;left:64px;top:58px;width:560px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:2px solid #14171c;border-radius:999px;background:#fff;font:700 12px ui-monospace,Menlo,Consolas,monospace;box-shadow:3px 3px 0 #14171c}
+h1{margin:26px 0 14px;font-size:78px;line-height:.95;letter-spacing:-2px;font-weight:800}
+h1 span{color:#3c5f99}
+.sub{margin:0;font-size:22px;line-height:1.45;color:#3f4752;max-width:520px}
+.pills{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.pill{padding:10px 16px;border:2px solid #14171c;border-radius:10px;background:#fff;font-weight:700;font-size:14px;box-shadow:3px 3px 0 #14171c}
+.pill.blue{background:#3c5f99;color:#fff}
+.right{position:absolute;right:54px;top:52px;width:520px;height:360px;border:3px solid #14171c;border-radius:14px;background:#eceef1;box-shadow:6px 6px 0 #14171c;overflow:hidden}
+.mock-top{height:44px;background:#fff;border-bottom:2px solid #14171c;display:flex;align-items:center;gap:8px;padding:0 14px}
+.dot{width:10px;height:10px;border-radius:50%;border:2px solid #14171c;background:#f4f5f7}
+.mock-url{margin-left:10px;padding:6px 12px;border:2px solid #c9ced6;border-radius:8px;background:#f4f5f7;font:600 12px ui-monospace,Menlo,Consolas,monospace;color:#596270}
+.mock-body{display:grid;grid-template-columns:150px 1fr;height:316px}
+.mock-side{background:#fff;border-right:2px solid #14171c;padding:14px}
+.ms-item{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;font-size:12px;font-weight:700;margin-bottom:4px}
+.ms-item.on{background:#dce5f3;border:2px solid #14171c}
+.ms-dot{width:16px;height:16px;border-radius:4px;border:2px solid #14171c;background:#fff}
+.mock-list{padding:10px;background:#fff}
+.ml-row{display:grid;grid-template-columns:18px 22px 1fr auto;gap:8px;align-items:center;padding:10px 8px;border-bottom:1px solid #d9dde3;font-size:12px}
+.ml-row.open{background:#f4f5f7;box-shadow:inset 4px 0 0 #14171c}
+.ml-name{font-weight:700}
+.ml-meta{color:#596270;font:11px 'IBM Plex Mono',monospace}
+.ml-ico{width:18px;height:18px;border:2px solid #3c5f99;border-radius:4px}
+.ml-ico.folder{background:#dce5f3}
+.foot{position:absolute;left:64px;bottom:44px;display:flex;align-items:center;gap:14px;color:#596270;font-size:14px;font-weight:600}
+.foot img{width:28px;height:28px;object-fit:contain}
+</style></head><body>
+<div class="canvas"><div class="frame"><div class="grid"></div><div class="accent"></div><div class="accent2"></div>
+  <div class="left">
+    <div class="badge">TERMUX · NODE.JS · LOCAL</div>
+    <h1>files<span>.</span></h1>
+    <p class="sub">Un explorador de archivos local para tu teléfono y tu máquina. Ve a cualquier ruta, edita, previsualiza y organiza.</p>
+    <div class="pills"><div class="pill blue">v0.2.0</div><div class="pill">sin dependencias de prod</div><div class="pill">mobile-first</div></div>
+  </div>
+  <div class="right">
+    <div class="mock-top"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="mock-url">~/proyectos/files-test</div></div>
+    <div class="mock-body">
+      <div class="mock-side">
+        <div class="ms-item on"><div class="ms-dot"></div>Inicio</div>
+        <div class="ms-item"><div class="ms-dot"></div>Descargas</div>
+        <div class="ms-item"><div class="ms-dot"></div>Almacén</div>
+        <div class="ms-item"><div class="ms-dot"></div>Raíz</div>
+      </div>
+      <div class="mock-list">
+        <div class="ml-row"><div class="ms-dot"></div><div class="ml-ico folder"></div><div class="ml-name">documentos</div><div class="ml-meta">12 elem.</div></div>
+        <div class="ml-row open"><div class="ms-dot"></div><div class="ml-ico"></div><div class="ml-name">README.md</div><div class="ml-meta">4 KB</div></div>
+        <div class="ml-row"><div class="ms-dot"></div><div class="ml-ico"></div><div class="ml-name">app.js</div><div class="ml-meta">50 KB</div></div>
+        <div class="ml-row"><div class="ms-dot"></div><div class="ml-ico"></div><div class="ml-name">datos.csv</div><div class="ml-meta">2 KB</div></div>
+        <div class="ml-row"><div class="ms-dot"></div><div class="ml-ico"></div><div class="ml-name">foto-a.png</div><div class="ml-meta">70 B</div></div>
+        <div class="ml-row"><div class="ms-dot"></div><div class="ml-ico"></div><div class="ml-name">demo.html</div><div class="ml-meta">1 KB</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><img src="soi-sub.svg" alt=""><img src="nagi-sub.svg" alt=""><img src="rena-sub.svg" alt=""><span>hecho con cariño para Termux · por farllirs</span></div>
+</div></div>
+</body></html>
